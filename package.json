@@ -31,7 +31,7 @@
         "@graphql-codegen/typescript-operations": "6.2.0",
         "@graphql-codegen/typescript-resolvers": "6.1.1",
         "@jest/globals": "30.5.2",
-        "@octokit/graphql-schema": "15.26.1",
+        "@octokit/graphql-schema": "16.0.0",
         "@types/jest": "30.0.0",
         "@types/node": "25.9.12",
         "@typescript-eslint/eslint-plugin": "8.74.0",
